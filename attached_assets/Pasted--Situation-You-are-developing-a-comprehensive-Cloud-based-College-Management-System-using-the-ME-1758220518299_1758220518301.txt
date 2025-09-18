@@ -1,0 +1,54 @@
+**Situation**
+You are developing a comprehensive Cloud-based College Management System using the MERN stack (MongoDB, Express, React, Node.js) with MongoDB Atlas, designed to provide a seamless, real-time collaborative platform for Students, Faculty, and Admin with distinct functional requirements and dynamic data management.
+
+**Task**
+Design and implement a full-stack web application with the following core functionalities:
+- Create a responsive multi-role authentication system with secure SignIn and SignUp pages
+- Develop robust role-based access control for Students, Faculty, and Admin
+- Implement real-time data management and interaction features specific to each user role
+- Ensure all data is securely stored and managed in MongoDB Atlas Cloud with instant updates
+
+**Objective**
+Build a robust, scalable College Management System that:
+- Provides seamless user experience across different roles
+- Enables efficient assignment management and real-time tracking
+- Maintains data integrity and security
+- Demonstrates effective cloud-based application architecture using MERN stack with instant data synchronization
+
+**Knowledge**
+- Implement MERN stack technologies with MongoDB Atlas real-time integration
+- Create comprehensive data models with specific, non-duplicative fields:
+  - Student Model: 
+    * name
+    * email
+    * enrollment_number (unique identifier)
+    * department
+    * active_assignments
+  - Faculty Model:
+    * name
+    * email
+    * department
+    * assigned_courses
+  - Assignment Model:
+    * title
+    * description
+    * due_date
+    * assigned_by
+    * assigned_to
+- Implement WebSocket or real-time database synchronization for instant frontend updates
+- Use JWT or session-based authentication for multi-role system
+- Create secure data models with role-specific permissions
+- Implement thorough data validation and error handling
+- Use MongoDB Atlas features for advanced data storage and real-time retrieval
+- Follow best practices for cloud security and data protection
+
+**Key Technical Requirements**
+- Frontend: React-based responsive design with real-time state management
+- Backend: Express.js with secure, role-based API endpoints
+- Database: MongoDB Atlas with real-time synchronization capabilities
+- Authentication: Multi-role secure login mechanism
+- Data Models: Comprehensive student, faculty, and assignment profiles
+- Deployment: Cloud-based infrastructure with scalability and instant data updates
+
+**Critical Implementation Guidelines**
+Your life depends on creating a seamless, secure multi-role authentication system. Ensure absolute separation of access and permissions between Students, Faculty, and Admin roles. Implement real-time data synchronization that updates instantly across all user interfaces without manual refresh. Do not compromise on security, data integrity, or real-time performance under any circumstances.
